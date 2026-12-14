@@ -30,21 +30,50 @@ class Home extends BaseController
             throw PageNotFoundException::forPageNotFound();
         }
 
-        $switch = [];
-
-        foreach ($people as $key => $className) {
-            $switch[] = ['slug' => $key, 'name' => config($className)->profile['displayName']];
-        }
-
         $person = config($people[$slug]);
 
         $data = [
             'title'  => $person->profile['displayName'] . ' | ' . ($person->text['portfolioTitle'] ?? 'BSIS Portfolio'),
             'p'      => $person,
             'slug'   => $slug,
-            'switch' => $switch,
+            'switch' => $this->switchList($people),
         ];
 
         return view('portfolio', $data);
+    }
+
+    /**
+     * http://localhost:8080/school  ->  Vision, Mission, Philosophy and Goals of City College of Calapan
+     */
+    public function school(): string
+    {
+        $people = config('Portfolio')->people;
+        $slug   = array_key_first($people);
+
+        $data = [
+            'title'   => 'Our School | ' . config('School')->name,
+            'p'       => config($people[$slug]),
+            'slug'    => $slug,
+            'switch'  => $this->switchList($people),
+            'school'  => config('School'),
+            'navBase' => base_url('portfolio/' . $slug),
+            'page'    => 'school',
+        ];
+
+        return view('school', $data);
+    }
+
+    /**
+     * List of people for the name switch in the header.
+     */
+    private function switchList(array $people): array
+    {
+        $switch = [];
+
+        foreach ($people as $key => $className) {
+            $switch[] = ['slug' => $key, 'name' => config($className)->profile['displayName']];
+        }
+
+        return $switch;
     }
 }

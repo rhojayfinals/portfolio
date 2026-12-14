@@ -1,3 +1,4 @@
+<?php $base = $navBase ?? ''; $page = $page ?? 'portfolio'; ?>
 <header class="site-header" id="header">
     <div class="bar">
         <details class="who" id="who">
@@ -13,12 +14,13 @@
         </details>
         <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="nav">Menu</button>
         <nav class="nav" id="nav" aria-label="Main navigation">
-            <a href="#home" class="active">Home</a>
-            <a href="#skills">Skills</a>
-            <a href="#achievement">Achievement</a>
-            <a href="#contact">Contact</a>
-            <a href="#favorites">Favorites</a>
-            <a href="#about">About</a>
+            <a href="<?= esc($base, 'attr') ?>#home"<?= $page === 'portfolio' ? ' class="active"' : '' ?>>Home</a>
+            <a href="<?= esc($base, 'attr') ?>#skills">Skills</a>
+            <a href="<?= esc($base, 'attr') ?>#achievement">Achievement</a>
+            <a href="<?= esc($base, 'attr') ?>#contact">Contact</a>
+            <a href="<?= esc($base, 'attr') ?>#favorites">Favorites</a>
+            <a href="<?= esc($base, 'attr') ?>#about">About</a>
+            <a href="<?= esc(base_url('school'), 'attr') ?>"<?= $page === 'school' ? ' class="active" aria-current="page"' : '' ?>>Our School</a>
         </nav>
     </div>
 </header>
