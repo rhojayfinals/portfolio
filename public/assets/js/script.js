@@ -19,7 +19,7 @@ document.addEventListener("click", (e) => { if (who.open && !who.contains(e.targ
 document.addEventListener("keydown", (e) => { if (e.key === "Escape") { who.open = false; } });
 
 /* Active nav link on scroll + back to top button */
-const links = Array.from(nav.querySelectorAll("a"));
+const links = Array.from(nav.querySelectorAll("a")).filter((a) => a.hash && document.querySelector(a.hash));
 const sections = links.map((a) => document.querySelector(a.hash));
 const topBtn = $("topBtn");
 function onScroll() {
@@ -38,8 +38,9 @@ window.addEventListener("resize", onScroll);
 onScroll();
 topBtn.addEventListener("click", () => window.scrollTo({ top: 0, behavior: "smooth" }));
 
-/* Contact form (frontend demonstration only) */
+/* Contact form (frontend demonstration only). Only exists on the portfolio page. */
 const form = $("contactForm");
+if (form) {
 const mailFallback = $("mailFallback");
 function mailtoLink() {
   const body = "Name: " + $("fName").value + "\nEmail: " + $("fEmail").value + "\n\n" + $("fMessage").value;
@@ -71,3 +72,4 @@ form.addEventListener("submit", (e) => {
     msg.hidden = true;
   }
 });
+}
