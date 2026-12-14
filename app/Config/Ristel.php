@@ -67,49 +67,64 @@ class Ristel extends BaseConfig
         ['title' => "Dean's Lister - Third Year",  'sy' => '[S.Y. - to be added]', 'img' => 'assets/img/ristel/certificates/deans-3y.jpg'],
     ];
 
-    /** Certificates are added later. Fill in the details from each real certificate. */
+    /** Her real certificates. Add new ones here and upload the picture to public/assets/img/ristel/certificates/. */
     public array $certificates = [
-        ['title' => 'NC II in Computer Systems Servicing (CSS)', 'type' => '[Certificate type]', 'issuer' => '[Issuer]', 'date' => '[Date]', 'text' => '[What the certificate is for.]', 'img' => 'assets/img/ristel/certificates/css-nc2.jpg'],
-        ['title' => 'Java Programming Training', 'type' => '[Certificate type]', 'issuer' => '[Issuer]', 'date' => '[Date]', 'text' => '[What the certificate is for.]', 'img' => 'assets/img/ristel/certificates/java-training.jpg'],
-        ['title' => 'Canva Graphic Design Training', 'type' => '[Certificate type]', 'issuer' => '[Issuer]', 'date' => '[Date]', 'text' => '[What the certificate is for.]', 'img' => 'assets/img/ristel/certificates/canva-training.jpg'],
+        ['title' => 'Computer System Servicing NC II (Refresher Course)', 'type' => 'Certificate of Participation', 'issuer' => 'TESDA', 'date' => 'September 2025',
+            'text' => 'Completed the refresher course for Computer System Servicing NC II, given in Calapan City, Oriental Mindoro.',
+            'img' => 'assets/img/ristel/certificates/css-nc2.jpg'],
+        ['title' => 'Programming (Java) NC III', 'type' => 'Certificate of Training', 'issuer' => 'TESDA and The Jobsmith Academy Corp. (TWSP scholar)', 'date' => 'Training: April 22 - May 26, 2026',
+            'text' => 'Completed a full qualification in Programming (Java) NC III under the Training for Work Scholarship Program (280 hours). Competencies include object-oriented analysis and design in Java and creating Java applications using object-oriented programming concepts.',
+            'img' => 'assets/img/ristel/certificates/java-training.jpg'],
+        ['title' => 'Graphic Design Using Canva', 'type' => 'Certificate of Participation', 'issuer' => 'Provincial Government of Oriental Mindoro, Department of Information and Communications Technology', 'date' => 'December 3 to 4, 2025',
+            'text' => 'Took part in a two-day training on graphic design using Canva at the Language Skills Institute of Oriental Mindoro.',
+            'img' => 'assets/img/ristel/certificates/canva-participation.jpg'],
+        ['title' => 'Graphic Design using Canva (Digital Literacy)', 'type' => 'Certificate of Completion', 'issuer' => 'DICT Oriental Mindoro (ILCDB and Digital Transformation Centers)', 'date' => 'December 3-4, 2025',
+            'text' => 'Completed the two-day Digital Literacy training at the Language Skills Institute - DTC, Provincial Capitol Complex, Camilmil, Calapan City.',
+            'img' => 'assets/img/ristel/certificates/canva-completion.jpg'],
+        ['title' => 'National Service Training Program (Literacy Training Services)', 'type' => 'Certificate of Completion', 'issuer' => 'City College of Calapan', 'date' => 'May 30, 2025',
+            'text' => 'Completed the National Service Training Program with specialization in Literacy Training Services and is recognized as a member of the National Service Training Corps (R.A. 9163).',
+            'img' => 'assets/img/ristel/certificates/nstp.jpg'],
+        ['title' => 'JPCS-CCC Secretary', 'type' => 'Certificate of Recognition', 'issuer' => 'Junior Philippine Computer Society - City College of Calapan Chapter', 'date' => 'April 28, 2026',
+            'text' => 'Recognized as Secretary for outstanding efforts and dedication that contributed to the success of the JPCS-CCC chapter.',
+            'img' => 'assets/img/ristel/certificates/jpcs-secretary.jpg'],
     ];
 
     public array $leadership = [
-        ['title' => 'JPCS-CCC Auditor, 3rd Year', 'text' => 'S.Y. 2026-2027 (current).', 'img' => 'assets/img/ristel/leadership/auditor.jpg'],
-        ['title' => 'JPCS-CCC Secretary, 2nd Year', 'text' => 'S.Y. 2025-2026.', 'img' => 'assets/img/ristel/leadership/secretary.jpg'],
-        ['title' => 'JPCS-CCC Assistant Secretary, 1st Year', 'text' => 'S.Y. 2024-2025.', 'img' => 'assets/img/ristel/leadership/assistant-secretary.jpg'],
-        ['title' => 'Department Officer, First-Year Representative', 'text' => '[Add a short description.]', 'img' => 'assets/img/ristel/leadership/department-officer.jpg'],
-        ['title' => 'NSTP 1 Coordinator', 'text' => '[Add a short description.]', 'img' => 'assets/img/ristel/leadership/nstp-coordinator.jpg'],
-        ['title' => 'LVS Organization Member', 'text' => '[Add a short description.]', 'img' => 'assets/img/ristel/leadership/lvs.jpg'],
-        ['title' => 'Organization Planning and Coordination', 'text' => 'Participation in organization planning, meetings, event preparation, and coordination.', 'img' => 'assets/img/ristel/leadership/planning.jpg'],
+        ['title' => 'JPCS-CCC Auditor, 3rd Year', 'text' => 'S.Y. 2026-2027 (current).', 'img' => 'assets/img/ristel/leadership/auditor.svg'],
+        ['title' => 'JPCS-CCC Secretary, 2nd Year', 'text' => 'S.Y. 2025-2026.', 'img' => 'assets/img/ristel/certificates/jpcs-secretary.jpg'],
+        ['title' => 'JPCS-CCC Assistant Secretary, 1st Year', 'text' => 'S.Y. 2024-2025.', 'img' => 'assets/img/ristel/leadership/assistant-secretary.svg'],
+        ['title' => 'Department Officer, First-Year Representative', 'text' => '[Add a short description.]', 'img' => 'assets/img/ristel/leadership/department-officer.svg'],
+        ['title' => 'NSTP 1 Coordinator', 'text' => '[Add a short description.]', 'img' => 'assets/img/ristel/leadership/nstp-coordinator.svg'],
+        ['title' => 'LVS Organization Member', 'text' => '[Add a short description.]', 'img' => 'assets/img/ristel/leadership/lvs.svg'],
+        ['title' => 'Organization Planning and Coordination', 'text' => 'Participation in organization planning, meetings, event preparation, and coordination.', 'img' => 'assets/img/ristel/leadership/planning.svg'],
     ];
 
     /** Research and coursework. */
     public array $research = [
-        ['title' => 'FRAGRANCE', 'text' => 'Group STS project proposal on aromatic rice genetics in Calapan City. Status: Proposal.', 'img' => 'assets/img/ristel/research/fragrance.jpg'],
-        ['title' => 'Bioplastico / RootPlast', 'text' => 'Group feasibility study on biodegradable plastic bags made from taro starch. Status: [Status to be added].', 'img' => 'assets/img/ristel/research/bioplastico.jpg'],
-        ['title' => 'Infographics', 'text' => 'Infographics on the CIA Triad, and on Indigenous Science and Technology in the Philippines.', 'img' => 'assets/img/ristel/research/infographics.jpg'],
+        ['title' => 'FRAGRANCE', 'text' => 'Group STS project proposal on aromatic rice genetics in Calapan City. Status: Proposal.', 'img' => 'assets/img/ristel/research/fragrance.svg'],
+        ['title' => 'Bioplastico / RootPlast', 'text' => 'Group feasibility study on biodegradable plastic bags made from taro starch. Status: [Status to be added].', 'img' => 'assets/img/ristel/research/bioplastico.svg'],
+        ['title' => 'Infographics', 'text' => 'Infographics on the CIA Triad, and on Indigenous Science and Technology in the Philippines.', 'img' => 'assets/img/ristel/research/infographics.svg'],
     ];
 
     /** Put a GitHub repository link in 'repo' to show "View on GitHub" for that project. */
     public array $projects = [
-        ['title' => 'Employee Information Management System (EIMS)', 'status' => 'Completed', 'img' => 'assets/img/ristel/projects/eims.jpg', 'repo' => '',
+        ['title' => 'Employee Information Management System (EIMS)', 'status' => 'Completed', 'img' => 'assets/img/ristel/projects/eims.svg', 'repo' => '',
             'text' => 'A Java console application with MySQL.'],
-        ['title' => 'Smart Trash System', 'status' => '[Status]', 'img' => 'assets/img/ristel/projects/smart-trash.jpg', 'repo' => '',
+        ['title' => 'Smart Trash System', 'status' => '[Status]', 'img' => 'assets/img/ristel/projects/smart-trash.svg', 'repo' => '',
             'text' => 'An ESP32-based smart trash bin integrated with PHP.'],
-        ['title' => 'School Clinic Scheduling Management System', 'status' => '[Status]', 'img' => 'assets/img/ristel/projects/clinic-scheduling.jpg', 'repo' => '',
+        ['title' => 'School Clinic Scheduling Management System', 'status' => '[Status]', 'img' => 'assets/img/ristel/projects/clinic-scheduling.svg', 'repo' => '',
             'text' => 'A group project for student appointments and clinic records.'],
-        ['title' => 'LoanGuard', 'status' => 'Proposal, with system work started', 'img' => 'assets/img/ristel/projects/loanguard.jpg', 'repo' => '',
+        ['title' => 'LoanGuard', 'status' => 'Proposal, with system work started', 'img' => 'assets/img/ristel/projects/loanguard.svg', 'repo' => '',
             'text' => 'A web-based loan management system.'],
-        ['title' => 'MusiTrack', 'status' => 'Proposal', 'img' => 'assets/img/ristel/projects/musitrack.jpg', 'repo' => '',
+        ['title' => 'MusiTrack', 'status' => 'Proposal', 'img' => 'assets/img/ristel/projects/musitrack.svg', 'repo' => '',
             'text' => 'A musical instrument trading management system.'],
-        ['title' => 'LibConnect', 'status' => 'Concept', 'img' => 'assets/img/ristel/projects/libconnect.jpg', 'repo' => '',
+        ['title' => 'LibConnect', 'status' => 'Concept', 'img' => 'assets/img/ristel/projects/libconnect.svg', 'repo' => '',
             'text' => 'A library management system.'],
-        ['title' => 'CENRD Recording Management', 'status' => 'Prototype', 'img' => 'assets/img/ristel/projects/cenrd.jpg', 'repo' => '',
+        ['title' => 'CENRD Recording Management', 'status' => 'Prototype', 'img' => 'assets/img/ristel/projects/cenrd.svg', 'repo' => '',
             'text' => 'A records management system.'],
-        ['title' => 'SiCaf', 'status' => '[Status]', 'img' => 'assets/img/ristel/projects/sicaf.jpg', 'repo' => '',
+        ['title' => 'SiCaf', 'status' => '[Status]', 'img' => 'assets/img/ristel/projects/sicaf.svg', 'repo' => '',
             'text' => 'An information system project.'],
-        ['title' => 'Personal Portfolio Website', 'status' => 'Ongoing', 'img' => 'assets/img/ristel/projects/portfolio.jpg', 'repo' => '',
+        ['title' => 'Personal Portfolio Website', 'status' => 'Ongoing', 'img' => 'assets/img/ristel/projects/portfolio.svg', 'repo' => '',
             'text' => 'Showcases my skills, achievements, and experiences.'],
     ];
 
@@ -134,8 +149,8 @@ class Ristel extends BaseConfig
         ['title' => 'Person', 'text' => 'Rhojay Shane F. Hife', 'img' => 'assets/img/ristel/favorites/person.jpg'],
         ['title' => 'Quote', 'text' => '“Do not do unto others what you do not want others to do unto you.”', 'img' => 'assets/img/ristel/favorites/quote.jpg'],
         ['title' => 'Activities', 'text' => 'Traveling, bonding, exploring', 'img' => 'assets/img/ristel/favorites/activities.jpg'],
-        ['title' => 'Books and Authors', 'text' => '[Insert]', 'img' => 'assets/img/ristel/favorites/books.jpg'],
-        ['title' => 'Memories with Family and Friends', 'text' => '[Insert photos and captions]', 'img' => 'assets/img/ristel/favorites/memories.jpg'],
+        ['title' => 'Books and Authors', 'text' => 'El Filibusterismo (Jose Rizal)', 'img' => 'assets/img/ristel/favorites/books.jpg'],
+        ['title' => 'Memories with Family and Friends', 'text' => '[Add a caption for this photo]', 'img' => 'assets/img/ristel/favorites/memories.jpg'],
     ];
 
     public array $education = [
