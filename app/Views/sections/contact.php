@@ -5,7 +5,7 @@
             <p><?= esc($p->text['contactInvite']) ?></p>
             <div class="info">
                 <p><strong>Email:</strong> <a href="mailto:<?= esc($p->profile['email'], 'attr') ?>"><?= esc($p->profile['email']) ?></a></p>
-                <p><strong>Mobile:</strong> <a href="tel:<?= esc($p->profile['mobile'], 'attr') ?>"><?= esc($p->profile['mobile']) ?></a></p>
+                <?php if (! empty($p->profile['mobile'])) { ?><p><strong>Mobile:</strong> <a href="tel:<?= esc($p->profile['mobile'], 'attr') ?>"><?= esc($p->profile['mobile']) ?></a></p><?php } ?>
                 <p><strong>Location:</strong> <?= esc($p->profile['location']) ?></p>
             </div>
             <div class="actions">
