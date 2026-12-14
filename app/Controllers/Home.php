@@ -2,6 +2,8 @@
 
 namespace App\Controllers;
 
+use CodeIgniter\Exceptions\PageNotFoundException;
+
 class Home extends BaseController
 {
     protected $helpers = ['portfolio'];
@@ -15,13 +17,32 @@ class Home extends BaseController
     }
 
     /**
-     * http://localhost:8080/portfolio  ->  the portfolio website
+     * http://localhost:8080/portfolio          ->  first portfolio in Config\Portfolio
+     * http://localhost:8080/portfolio/ristel   ->  that person's portfolio
      */
-    public function portfolio(): string
+    public function portfolio(?string $slug = null): string
     {
+        $people = config('Portfolio')->people;
+
+        $slug = $slug ?? array_key_first($people);
+
+        if (! isset($people[$slug])) {
+            throw PageNotFoundException::forPageNotFound();
+        }
+
+        $switch = [];
+
+        foreach ($people as $key => $className) {
+            $switch[] = ['slug' => $key, 'name' => config($className)->profile['displayName']];
+        }
+
+        $person = config($people[$slug]);
+
         $data = [
-            'title' => 'Rhojay S. F. Hife | BSIS Portfolio',
-            'p'     => config('Portfolio'),
+            'title'  => $person->profile['displayName'] . ' | ' . ($person->text['portfolioTitle'] ?? 'BSIS Portfolio'),
+            'p'      => $person,
+            'slug'   => $slug,
+            'switch' => $switch,
         ];
 
         return view('portfolio', $data);

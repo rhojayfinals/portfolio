@@ -14,6 +14,20 @@
         <?php } ?>
     </div>
 
+    <h3 class="sub">Certificates and Trainings</h3>
+    <div class="grid">
+        <?php foreach ($p->certificates as $cert) { ?>
+            <details class="card">
+                <summary><span class="tag"><?= esc($cert['type']) ?></span><span><?= esc($cert['title']) ?></span></summary>
+                <div class="more">
+                    <p><strong><?= esc($cert['issuer']) ?></strong><br><?= esc($cert['date']) ?></p>
+                    <p><?= esc($cert['text']) ?></p>
+                    <?= img_slot($cert['img'], 'Certificate: ' . $cert['title'], 'cert') ?>
+                </div>
+            </details>
+        <?php } ?>
+    </div>
+
     <h3 class="sub">Student Leadership</h3>
     <div class="grid">
         <?php foreach ($p->leadership as $item) { ?>

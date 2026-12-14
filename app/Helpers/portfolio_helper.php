@@ -9,9 +9,9 @@ if (! function_exists('img_slot')) {
     /**
      * Image box that shows a dashed placeholder until the image file exists in public/.
      */
-    function img_slot(string $path, string $label): string
+    function img_slot(string $path, string $label, string $class = ''): string
     {
-        return '<div class="slot"><span>Add image:<br>' . esc($path) . '</span>'
+        return '<div class="slot' . ($class !== '' ? ' ' . esc($class, 'attr') : '') . '"><span>Add image:<br>' . esc($path) . '</span>'
             . '<img src="' . esc(base_url($path), 'attr') . '" alt="' . esc($label, 'attr') . '" onerror="this.remove()"></div>';
     }
 }

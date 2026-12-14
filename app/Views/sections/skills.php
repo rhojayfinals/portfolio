@@ -5,7 +5,7 @@
             <div class="card">
                 <div class="ico" aria-hidden="true"><?= esc($category['icon']) ?></div>
                 <h3><?= esc($category['title']) ?></h3>
-                <span class="tag"><?= esc($category['label']) ?></span>
+                <?= $category['label'] !== '' ? '<span class="tag">' . esc($category['label']) . '</span>' : '' ?>
                 <ul style="margin-top:12px">
                     <?php foreach ($category['items'] as $item) { ?>
                         <li><?= esc($item) ?></li>

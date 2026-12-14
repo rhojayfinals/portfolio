@@ -13,6 +13,11 @@ nav.querySelectorAll("a").forEach((a) => a.addEventListener("click", () => {
   menuBtn.setAttribute("aria-expanded", "false");
 }));
 
+/* Name switch: close when clicking outside or pressing Escape */
+const who = $("who");
+document.addEventListener("click", (e) => { if (who.open && !who.contains(e.target)) { who.open = false; } });
+document.addEventListener("keydown", (e) => { if (e.key === "Escape") { who.open = false; } });
+
 /* Active nav link on scroll + back to top button */
 const links = Array.from(nav.querySelectorAll("a"));
 const sections = links.map((a) => document.querySelector(a.hash));

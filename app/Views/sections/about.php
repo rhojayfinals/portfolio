@@ -22,6 +22,16 @@
         <?php } ?>
     </div>
 
+    <?php $extra = $p->extra ?? []; ?>
+    <?= isset($extra['family']) ? '<h3 class="sub">Family</h3>' : '' ?>
+    <div class="grid">
+        <?php foreach ($extra['family'] ?? [] as $member) { ?>
+            <div class="card"><span class="tag"><?= esc($member['relation']) ?></span><h3 style="margin-top:8px"><?= esc($member['name']) ?></h3></div>
+        <?php } ?>
+    </div>
+    <?= isset($extra['values']) ? '<h3 class="sub">Personality and Values</h3><p>' . esc($extra['values']) . '</p>' : '' ?>
+    <?= isset($extra['motto']) ? '<h3 class="sub">Personal Motto</h3><p class="quote">' . esc($extra['motto']) . '</p>' : '' ?>
+
     <div class="two">
         <div>
             <h3 class="sub">Leadership Background</h3>
