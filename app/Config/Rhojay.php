@@ -15,7 +15,6 @@ class Rhojay extends BaseConfig
         'displayName' => 'Rhojay Shane F. Hife',
         'fullName'    => 'Rhojay Shane Francisco Hife',
         'email'       => 'rhojayyyyy@gmail.com',
-        'mobile'      => '09308233508',
         'location'    => 'Calapan City, Oriental Mindoro, Philippines',
         'photo'       => 'assets/img/rhojay/profile.jpg',
         'socials'     => [
